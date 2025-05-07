@@ -1,7 +1,11 @@
 /your_project_root/
+
 ├── app/                        # Main application package
+
 │   ├── init.py             # Application factory, initializes app and extensions
+
 │   ├── static/                 # Static files (CSS, JavaScript, images)
+
 │   │   ├── css/
 │   │   ├── js/
 │   │   └── img/
