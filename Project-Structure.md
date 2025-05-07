@@ -39,7 +39,7 @@
     ├── .gitignore                  # Specifies intentionally untracked files for Git to ignore
     ├── requirements.txt            # Project dependencies and their versions
     ├── run.py                      # Application entry point (runs the Flask development server)
-    └── README.md                   # This file: Project documentation
+    └── README.md                   # Project documentation
 
 ## Key File Descriptions
 
