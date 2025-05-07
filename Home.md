@@ -28,7 +28,3 @@ This application serves as a template and starting point for a personal website 
     The `.flaskenv` file sets `FLASK_APP=run.py` and `FLASK_DEBUG=1`.
 
 
-## Project Structure
-
-
-
