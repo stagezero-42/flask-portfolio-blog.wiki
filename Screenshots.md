@@ -21,7 +21,7 @@
 
 # Published pages
 
-##Portfolio and Blog pages
+## Portfolio and Blog pages
 
 Identical layouts but selectected in the Admin Dashboard. Click on a Post and it opens in a single page.
 
